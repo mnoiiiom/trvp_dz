@@ -1,44 +1,4 @@
 {
-  "flights": [
-    {
-      "flight_id": "FL1768156721027",
-      "destination": "Москва",
-      "dt": "1111-11-11T11:11:00",
-      "aircraft_id": "LM2017"
-    },
-    {
-      "flight_id": "FL1768156742094",
-      "destination": "Москва",
-      "dt": "1111-12-12T11:11:00",
-      "aircraft_id": "A320"
-    },
-    {
-      "flight_id": "FL1768245905039",
-      "destination": "Сочи",
-      "dt": "1111-12-12T11:11:00",
-      "aircraft_id": "SSJ100"
-    }
-  ],
-  "bookings": [
-    {
-      "booking_id": "BK1768156825716",
-      "full_name": "цацаца",
-      "flight_id": "FL1768156721027"
-    },
-    {
-      "booking_id": "BK1768156831777",
-      "full_name": "вава",
-      "flight_id": "FL1768156721027"
-    },
-    {
-      "booking_id": "BK1768156835047",
-      "full_name": "фыыв",
-      "flight_id": "FL1768156721027"
-    },
-    {
-      "booking_id": "BK1768245910710",
-      "full_name": "вава",
-      "flight_id": "FL1768156742094"
-    }
-  ]
+  "flights": [],
+  "bookings": []
 }
